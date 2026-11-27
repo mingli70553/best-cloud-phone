@@ -10,6 +10,8 @@ Core Positioning: Specialized in mobile social media multi-account opera
 
 DuoPlus Cloud Phone runs on genuine ARM hardware. Each device has a complete, independent hardware fingerprint, including an IMEI, MAC address, and Android ID. It can pass Google Play Integrity's Level 3 certification, allowing it to be recognized by overseas platforms as a physical device rather than an emulator. This helps reduce account association and platform risk from the device environment level.
 
+![DuoPlus](./en-duoplus.png)
+
 ### Key Features
 
 *   **Proxy IP and Localized Environment Configuration:** Supports proxy IPs in more than 150 countries and regions, with compatibility for SOCKS5, HTTP, and HTTPS protocols. It offers bulk import, group management, device binding, proxy pool scheduling, and automatic switching when connection issues occur. It can also simulate GPS, SIM card, and cellular tower information based on the proxy IP, while allowing users to customize device models, languages, and time zones to create localized environments for accounts targeting different markets
@@ -29,6 +31,7 @@ DuoPlus Cloud Phone runs on genuine ARM hardware. Each device has a 
     
 *   Proxy must be purchased separately or configured by users
     
+![DuoPlus Cloud Phone](./en-duoplus-phone.png)
 
 ### [**Pricing Model**](https://www.duoplus.net/pricing/)
 
@@ -43,6 +46,8 @@ Teams focused on mobile social media multi-account operations (TikTok, 
 Core Positioning: AI-powered social media marketing assistant, one of the earliest providers to launch Android 13/14/15 cloud phones.
 
 GeeLark's core team has extensive experience in global digital marketing, with multiple industry awards and strong recognition in TikTok operations. It features unique hardware fingerprinting and RPA-based social media automation, enabling secure management of multiple social media accounts.
+
+![GeeLark](./en-geelark.png)
 
 ### Key Features
 
@@ -63,6 +68,7 @@ GeeLark's core team has extensive experience in global digital marketin
     
 *   No built-in cloud number service; users must configure their own proxies 
     
+![GeeLark Cloud Phone](./en-geelark-phone.png)
 
 ### [**Pricing Model**](https://www.geelark.com/pricing/)
 
@@ -77,6 +83,8 @@ Experienced TikTok marketing teams; small teams needing AIGC-assisted co
 Core Positioning: All-in-one cloud phone platform offering standard cloud phones, cloud physical phones, and real device testing lines, covering game automation and basic social media operations.
 
 VMOS Cloud is an established cloud phone provider with a large user base. It supports custom device parameters including model and GPS, and passes Google Play Integrity and IPhey certifications. Users can manage multiple social media accounts and automate operations across multiple Android cloud phones via AI-driven workflows.
+
+![VMOS](./en-vmos.png)
 
 ### Key Features
 
@@ -99,6 +107,7 @@ VMOS Cloud is an established cloud phone provider with a large user 
     
 *   AIGC features require additional paid subscription 
     
+![VMOS Cloud Phone](./en-vmos-phone.png)
 
 ### [**Pricing Model**](https://www.vmoscloud.com/price)
 
@@ -113,6 +122,8 @@ Users needing short-term bulk automation, game studios, or developers r
 Core Positioning: Companion cloud phone product for the Bit Browser ecosystem, excelling in real device parameter simulation and RPA automation.
 
 Bit Cloud Phone simulates Android mobile environments on MAC and Windows 10/11 using real phone parameters, allowing users to create and run multiple independent mobile environments without physical devices. Developed in parallel with Bit Browser, it offers seamless integration and consistent user experience.
+
+![Bit](./en-bit.png)
 
 ### Key Features
 
@@ -137,6 +148,7 @@ Bit Cloud Phone simulates Android mobile environments on MAC and Windo
     
 *   Does not provide free proxy
     
+![Bit Cloud Phone](./en-bit-phone.png)
 
 ### [**Pricing Model**](https://www.bitbrowser.net/price)
 
@@ -151,6 +163,8 @@ Teams already using the Bit Browser ecosystem; users needing to manage
 Core Positioning: Cloud phone solution for brands, e-commerce businesses, MCN agencies, and social media marketers, providing global social media marketing and traffic generation capabilities.
 
 OG Cloud Phone uses real ARM chips with dedicated static IPs to reduce application risk detection. It supports over 100 major global applications, meeting the needs of enterprise teams managing multiple accounts across platforms.
+
+![OGPhone](./en-og.png)
 
 ### Key Features
 
@@ -171,6 +185,7 @@ OG Cloud Phone uses real ARM chips with dedicated static IPs to redu
     
 *   Complex user interface with steep initial learning curve 
     
+![OGPhone Cloud Phone](./en-og-phone.png)
 
 ### [**Pricing Model**](https://www.ogcloud.com/portal/groupList)
 
