@@ -255,4 +255,4 @@ Choosing the right cloud phone for your business scenario reduces both
 *   If you prioritize regional nodes and multi-language localization → OGPhone
     
 
-[Start Now](https://www.duoplus.cn/share/gwblog)
+[Start Now](https://my.duoplus.net/landing/en/)
